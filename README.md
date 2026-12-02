@@ -117,7 +117,6 @@ SXMe Helper:
 - Non gestisce i server di streaming.
 - Non salva la posizione di riproduzione nel database S4Me.
 - Non modifica le impostazioni di S4Me.
-- Non crea o modifica `script.s4me.continue`.
 - Non richiede che i contenuti siano inseriti nella libreria video di Kodi.
 
 ## 6. Limiti tecnici e dipendenze
@@ -231,7 +230,7 @@ La scelta di mantenere separati i due addon offre diversi vantaggi:
 
 # Installazione
 
-1. Copia la cartella `script.sxme.helper` in `addons/` del profilo Kodi (oppure installa lo zip della versione da `backups/script.sxme.helper/`, creato con `tools/package.py`).
+1. Copia la cartella `script.sxme.helper` in `addons/` del profilo Kodi (oppure installa lo zip).
 2. Riavvia Kodi.
 3. Apri **SXMe Helper** dal menu programmi o aggiungilo alla home.
 4. Verifica **Impostazioni → Integrazione → Stato**.
